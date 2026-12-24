@@ -1,0 +1,34 @@
+# Compiled binaries & build artifacts (C / C++ / MinGW / Dev-C++)
+*.exe
+*.o
+*.out
+gmon.out
+
+# Dev-C++ & Visual Studio IDE files
+*.dev
+*.layout
+Makefile.win
+.vs/
+*.suo
+*.user
+*.sln
+*.vcxproj*
+
+# Keil uVision2 / 8051 build artifacts & Proteus files
+*.OBJ
+*.LST
+*.M51
+*.plg
+*.hex
+*.lnp
+*.Bak
+*.Opt
+*.Uv2
+*.pdsprj
+*.pdsbak
+*.workspace
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
